@@ -1,7 +1,6 @@
 {
   "latest": "1.0.0",
-  "url": "https://github.com/goodgod7006/jianghuupdate",
+  "notice": "江湖更新公告",
   "notes": "首次发布",
-  "minSafe": "1.0.0",
-  "notice": "江湖更新提醒脚本"
+  "url": "https://github.com/goodgod7006/jianghuupdate"
 }
