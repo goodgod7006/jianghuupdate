@@ -1,6 +1,7 @@
 {
-  "latest": "1.0.1",
-  "notice": "江湖更新公告",
-  "notes": "测试",
-  "url": "https://github.com/goodgod7006/jianghuupdate"
+  "version": "1.0",
+  "changelog": [
+    "初始版本"
+  ],
+  "update_url": "https://github.com/goodgod7006/jianghuupdate"
 }
